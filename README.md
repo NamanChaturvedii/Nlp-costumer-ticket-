@@ -95,13 +95,7 @@ Authorization: Bearer <token>
 - PostgreSQL
 - n8n (self-hosted)
 - Docker & Docker Compose
-
-### Run with Docker
-```bash
-git clone <your-repo-link>
-cd project-folder
-docker-compose up --build
-```
+  
 
 ### Run Locally
 ```bash
